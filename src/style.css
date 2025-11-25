@@ -1,0 +1,4 @@
+@import "tailwindcss";
+#hide-btn:checked + label {
+  display: none;
+}

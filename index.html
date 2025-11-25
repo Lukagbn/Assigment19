@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="data.js" defer type="module"></script>
+    <script src="app.js" defer type="module"></script>
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body>
+    <main class="w-full">
+      <div class="flex justify-center">
+        <input type="checkbox" class="hide-btn invisible" id="hide-btn" />
+        <label
+          for="hide-btn"
+          class="bg-red-400 text-white rounded-lg px-4 py-2 cursor-pointer"
+        >
+          disappear
+        </label>
+      </div>
+      <div class="flex justify-center items-center">
+        <img class="first-img w-[300px] mb-5" alt="javascript img" />
+      </div>
+      <section
+        id="images-list"
+        class="grid grid-cols-3 mx-auto max-w-[1600px] gap-4"
+      ></section>
+    </main>
+  </body>
+</html>
